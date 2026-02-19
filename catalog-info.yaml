@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: argocd-test2-new
+  description: Python app that displays time - named argocd-test2-new
+  annotations:
+    github.com/project-slug: Backstage-IDP-PoC/argocd-test2-new
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name:  Backstage_PoC/argocd-test2-new/main
+    argocd/app-name: argocd-test2-new
+    argocd/instance-name: main
+ 
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
